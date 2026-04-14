@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="VehiculoMAUI.Views.HistorialMantenimientosPage"
+             Title="Historial de Mantenimientos">
+
+    <VerticalStackLayout Padding="16" Spacing="0">
+        <Label Text="10/03/22 - Cambio de Aceite $500" FontSize="15" Padding="8,14" />
+        <BoxView HeightRequest="1" Color="LightGray" HorizontalOptions="Fill" />
+        <Label Text="02/02/22 - Revisión de Frenos $1200" FontSize="15" Padding="8,14" />
+        <BoxView HeightRequest="1" Color="LightGray" HorizontalOptions="Fill" />
+    </VerticalStackLayout>
+
+</ContentPage>

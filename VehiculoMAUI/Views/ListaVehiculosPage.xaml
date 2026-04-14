@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="VehiculoMAUI.Views.ListaVehiculosPage"
+             Title="Lista de Vehículos">
+
+    <VerticalStackLayout Padding="16" Spacing="0">
+        <SearchBar Placeholder="Buscar..." HorizontalOptions="Fill" />
+
+        <Grid ColumnDefinitions="*,Auto" Padding="4,10">
+            <Label Grid.Column="0" Text="ABC123 - Nissan Sentra" VerticalOptions="Center" FontSize="15" />
+            <Button Grid.Column="1" Text="Ver Detalle" FontSize="12" HeightRequest="36" Padding="8,0"
+                    BorderWidth="1" BorderColor="Gray" BackgroundColor="White" TextColor="Black" />
+        </Grid>
+        <BoxView HeightRequest="1" Color="LightGray" HorizontalOptions="Fill" />
+
+        <Grid ColumnDefinitions="*,Auto" Padding="4,10">
+            <Label Grid.Column="0" Text="XY2456 - Ford F-150 2018" VerticalOptions="Center" FontSize="15" />
+            <Button Grid.Column="1" Text="Ver Detalle" FontSize="12" HeightRequest="36" Padding="8,0"
+                    BorderWidth="1" BorderColor="Gray" BackgroundColor="White" TextColor="Black" />
+        </Grid>
+        <BoxView HeightRequest="1" Color="LightGray" HorizontalOptions="Fill" />
+    </VerticalStackLayout>
+
+</ContentPage>

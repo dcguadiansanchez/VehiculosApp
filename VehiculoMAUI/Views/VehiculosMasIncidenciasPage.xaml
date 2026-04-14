@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="VehiculoMAUI.Views.VehiculosMasIncidenciasPage"
+             Title="Vehículos con Más Incidencias">
+
+    <VerticalStackLayout Padding="20" Spacing="12">
+        <BoxView HeightRequest="1" Color="LightGray" HorizontalOptions="Fill" Margin="0,8" />
+        <BoxView HeightRequest="1" Color="LightGray" HorizontalOptions="Fill" Margin="0,8" />
+        <BoxView HeightRequest="1" Color="LightGray" HorizontalOptions="Fill" Margin="0,8" />
+        <Button Text="Ver Reporte" HorizontalOptions="Center" WidthRequest="160" HeightRequest="46"
+                Margin="0,16,0,0" BorderWidth="1" BorderColor="Gray" BackgroundColor="White" TextColor="Black" />
+    </VerticalStackLayout>
+
+</ContentPage>

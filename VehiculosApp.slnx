@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="VehiculoMAUI/VehiculosMAUI.csproj">
+    <Deploy Solution="Debug|*" />
+  </Project>
+  <Project Path="VehiculosAPI/VehiculosAPI.csproj" />
+</Solution>

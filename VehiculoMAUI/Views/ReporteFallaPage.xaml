@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="VehiculoMAUI.Views.ReporteFallaPage"
+             Title="Reporte de Falla">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="20" Spacing="12">
+            <Label Text="Fecha:" FontSize="15" />
+            <Entry HorizontalOptions="Fill" />
+            <Editor Placeholder="Descripción del Problema" HeightRequest="140" HorizontalOptions="Fill" />
+            <Button Text="Guardar" HorizontalOptions="Center" WidthRequest="160" Margin="0,16,0,0"
+                    BorderWidth="1" BorderColor="Gray" BackgroundColor="White" TextColor="Black" />
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>

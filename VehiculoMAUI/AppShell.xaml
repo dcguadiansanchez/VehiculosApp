@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<Shell
+    x:Class="VehiculoMAUI.AppShell"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    xmlns:views="clr-namespace:VehiculoMAUI.Views"
+    Title="VehiculosApp">
+
+    <TabBar>
+        <ShellContent Title="Inicio" ContentTemplate="{DataTemplate views:InicioPage}" Route="InicioPage" />
+        <ShellContent Title="Reg. Vehículo" ContentTemplate="{DataTemplate views:RegistrarVehiculoPage}" Route="RegistrarVehiculoPage" />
+        <ShellContent Title="Lista" ContentTemplate="{DataTemplate views:ListaVehiculosPage}" Route="ListaVehiculosPage" />
+        <ShellContent Title="Detalle" ContentTemplate="{DataTemplate views:DetalleVehiculoPage}" Route="DetalleVehiculoPage" />
+        <ShellContent Title="Reg. Mantto" ContentTemplate="{DataTemplate views:RegistrarMantenimientoPage}" Route="RegistrarMantenimientoPage" />
+        <ShellContent Title="Historial" ContentTemplate="{DataTemplate views:HistorialMantenimientosPage}" Route="HistorialMantenimientosPage" />
+        <ShellContent Title="Falla" ContentTemplate="{DataTemplate views:ReporteFallaPage}" Route="ReporteFallaPage" />
+        <ShellContent Title="Rep. Servicios" ContentTemplate="{DataTemplate views:ReporteServiciosVehiculoPage}" Route="ReporteServiciosVehiculoPage" />
+        <ShellContent Title="Incidencias" ContentTemplate="{DataTemplate views:VehiculosMasIncidenciasPage}" Route="VehiculosMasIncidenciasPage" />
+        <ShellContent Title="Catálogos" ContentTemplate="{DataTemplate views:CatalogosPage}" Route="CatalogosPage" />
+    </TabBar>
+
+</Shell>
